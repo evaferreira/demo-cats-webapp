@@ -1,0 +1,13 @@
+.heading {
+  font-size: 1.625rem;
+  margin-bottom: 16px;
+}
+
+.grid {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 16px;
+}

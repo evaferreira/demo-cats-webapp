@@ -1,0 +1,18 @@
+.main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 16px 48px;
+  display: grid;
+  gap: 48px;
+}
+
+.heading {
+  font-size: 1.625rem;
+  margin-bottom: 16px;
+}
+
+.cats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
