@@ -14,7 +14,8 @@ export function CatCard({ cat }: CatCardProps) {
         <p className={styles.breed}>{cat.breed}</p>
         <p>{cat.description}</p>
         <p className={styles.favouriteToy}>
-          <strong>Favourite toy:</strong> <span>{cat.favouriteToy}</span>
+          <strong className={styles.favouriteToyLabel}>Favourite toy:</strong>{' '}
+          <span>{cat.favouriteToy}</span>
         </p>
       </div>
     </article>
