@@ -13,6 +13,9 @@ export function CatCard({ cat }: CatCardProps) {
         <h3 className={styles.name}>{cat.name}</h3>
         <p className={styles.breed}>{cat.breed}</p>
         <p>{cat.description}</p>
+        <p className={styles.favouriteToy}>
+          <strong>Favourite toy:</strong> <span>{cat.favouriteToy}</span>
+        </p>
       </div>
     </article>
   )

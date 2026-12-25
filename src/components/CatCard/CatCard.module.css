@@ -26,3 +26,9 @@
   font-size: 1rem;
   margin-bottom: 8px;
 }
+
+.favouriteToy {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: var(--color-muted);
+}

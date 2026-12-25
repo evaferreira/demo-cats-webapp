@@ -12,12 +12,14 @@ const cat: Cat = {
 }
 
 describe('CatCard', () => {
-  it('shows the name, breed and description of the cat', () => {
+  it('shows the name, breed, description and favourite toy of the cat', () => {
     render(<CatCard cat={cat} />)
 
     expect(screen.getByRole('heading', { name: 'Chipa' })).toBeInTheDocument()
     expect(screen.getByText('Domestic shorthair')).toBeInTheDocument()
     expect(screen.getByText('Follows the sun around the house.')).toBeInTheDocument()
+    expect(screen.getByText('Favourite toy:')).toBeInTheDocument()
+    expect(screen.getByText('A crinkly paper ball')).toBeInTheDocument()
   })
 
   it('describes the portrait for screen readers', () => {
